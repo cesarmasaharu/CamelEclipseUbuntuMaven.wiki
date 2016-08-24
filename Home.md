@@ -1,6 +1,6 @@
-Welcome to the CamelEclipseUbuntuMaven wiki!
+**Welcome to the CamelEclipseUbuntuMaven wiki!**
 
-Eclipse neon
-apache Camel 2.15
-Java jdk 8
-SO:ubuntu 16.04
+**Eclipse neon<br>**
+**apache Camel 2.15<br>**
+**Java jdk 8<br>**
+**SO:ubuntu 16.04**
